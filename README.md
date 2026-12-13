@@ -7,6 +7,7 @@ It also takes orders with exact totals, books appointment slots, screens leads, 
 - Manifest V3, plain JavaScript, no build step, no server of its own
 - No licence lock: change it, put your own name and logo on it, publish your own version
 - Ready-made version on the Chrome Web Store: search for "WA AI Reply"
+- Like it? [Support the project with a donation](https://rameezscripts.com/donate.php)
 
 ---
 
@@ -102,6 +103,12 @@ bash tools/pack.sh    # writes the zip into dist/
 | `auth/ext-auth.html` | The sign-in page you host (step 2) |
 | `kit/` | Optional PHP endpoint for "My portal" |
 | `tools/` | Check and pack scripts |
+
+## Support the project
+
+WA AI Reply and its source code are free. If it saves you time, a small donation keeps it updated:
+
+**[Donate on rameezscripts.com](https://rameezscripts.com/donate.php)**
 
 ## Need help or a custom version?
 
