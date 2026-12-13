@@ -1,0 +1,71 @@
+<!--
+  Developed by Mohammad Rameez Imdad (Rameez Scripts)
+  WhatsApp: https://wa.me/923435347417 (For Custom Projects)
+  YouTube: https://www.youtube.com/@rameezimdad (Subscribe for more!)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WA AI Reply</title>
+  <script src="js/shape.js"></script>
+  <link rel="stylesheet" href="css/ui.css">
+</head>
+<body class="popup">
+<script src="js/theme.js"></script>
+  <header class="pop-top">
+    <img src="icons/icon48.png" alt="" class="sb-logo" width="30" height="30">
+    <div class="ttl"><b>WA AI Reply</b><small id="engineLine">by Rameez Scripts</small></div>
+    <button class="nav-btn" data-open="dashboard" aria-label="Open Inbox" title="Inbox"><i class="fa-solid fa-inbox"></i></button>
+    <button class="nav-btn" data-open="engine" aria-label="Settings" title="Settings"><i class="fa-solid fa-gear"></i></button>
+  </header>
+
+  <main class="pop-body">
+    <section class="pop-card">
+      <div class="toggle-row">
+        <div class="txt"><b><i class="fa-solid fa-robot"></i> Auto-reply</b><span class="hint" id="whyOff">Replies to new WhatsApp messages</span></div>
+        <input type="checkbox" class="toggle" id="enabled" aria-label="Auto-reply on or off">
+      </div>
+      <div class="conn" id="conn"><span class="dot"></span><span>Checking WhatsApp tab…</span></div>
+    </section>
+
+
+
+    <section class="pop-card g-pop" id="gPop" aria-label="Google account and Sheet">
+      <div class="g-pop-row" id="gPopAcct"></div>
+      <div class="g-pop-row" id="gPopSheet"></div>
+    </section>
+
+    <section class="mini-kpi" aria-label="Today">
+      <div class="small-box bg-success"><div class="inner"><h3 id="sSent">0</h3><p>Replied</p></div><i class="icon fa-solid fa-paper-plane"></i></div>
+      <div class="small-box bg-info"><div class="inner"><h3 id="sHuman">0</h3><p>Needs you</p></div><i class="icon fa-solid fa-user-clock"></i></div>
+      <div class="small-box bg-navy"><div class="inner"><h3 id="sSkip">0</h3><p>Skipped</p></div><i class="icon fa-solid fa-forward"></i></div>
+      <div class="small-box bg-danger"><div class="inner"><h3 id="sError">0</h3><p>Errors</p></div><i class="icon fa-solid fa-triangle-exclamation"></i></div>
+    </section>
+
+    <section class="pop-card" id="draftCard" hidden>
+      <h2><i class="fa-solid fa-paper-plane"></i> Ready to send</h2>
+      <div class="list" id="drafts"></div>
+    </section>
+
+    <section class="pop-card" id="pausedCard" hidden>
+      <h2><i class="fa-solid fa-circle-pause"></i> Paused chats</h2>
+      <div class="list" id="paused"></div>
+    </section>
+
+    <section class="pop-card">
+      <h2><i class="fa-solid fa-clock-rotate-left"></i> Recent activity</h2>
+      <div class="list" id="log"></div>
+    </section>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" id="openWa"><i class="fa-brands fa-whatsapp"></i> Open WhatsApp</button>
+      <button class="btn btn-secondary" id="openPanel"><i class="fa-solid fa-table-columns"></i> Side panel</button>
+      <button class="btn btn-primary" data-open="dashboard"><i class="fa-solid fa-inbox"></i> Inbox</button>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="js/popup.js"></script>
+</body>
+</html>
