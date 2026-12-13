@@ -860,6 +860,7 @@ body.dark-mode .dlg::backdrop { background: rgba(0, 0, 0, .8); }
 .lic-src-row .btn { min-height: 44px; }
 .lic-help-card { --c: var(--navy-accent); display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 64px; padding: 10px 16px 10px 10px; border: 1px solid var(--pl-line); border-radius: 18px; background: color-mix(in srgb, var(--c) 5%, var(--bg-card)); color: var(--text-primary); text-decoration: none; transition: border-color .2s, transform .2s, background .2s; }
 .lic-help-card.wa { --c: #25D366; }
+.lic-help-card.give { --c: var(--danger); grid-column: 1 / -1; }
 .lic-help-card:hover { transform: translateY(-1px); border-color: color-mix(in srgb, var(--c) 55%, transparent); background: color-mix(in srgb, var(--c) 10%, var(--bg-card)); color: var(--text-primary); }
 .lic-help-mark { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 14px; background: var(--c); color: #fff; font-size: 20px; }
 .lic-help-card.wa .lic-help-mark { color: #06301F; font-size: 22px; }
